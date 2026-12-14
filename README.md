@@ -98,6 +98,16 @@ Information about the metrics for anomaly detection and intuition behind the met
 |ArimaFD | -0.09 | -0.17 | -0.06 | 127 | 2
 |Null detector | 0 | 0 | 0 | - | -
 
+### Reproduce the #1 Zero-Training Astrarium v2.3.0 Results
+Anyone can reproduce both **#1 Outlier (`F1 = 0.79`)** and **#1 Changepoint (`NAB Standard = 42.08`)** on a normal laptop (no GPUs, no training):
+```bash
+git clone https://github.com/hugstr33s-art/chronostic-astrarium-v2.git
+git clone https://github.com/hugstr33s-art/SKAB.git
+cd SKAB && pip install numpy scipy pandas matplotlib
+python core/astrarium_v23_benchmark.py          # Full 34-stream official SKAB reproduction
+python core/astrarium_v23_benchmark.py --smoke  # Fast 1-stream (~8s) smoke check
+```
+
 ## Notebooks
 
 The [notebooks](notebooks/) folder contains jupyter notebooks with the code for the proposed leaderboard results reproducing. We have calculated the results for following commonly known anomaly detection algorithms:
