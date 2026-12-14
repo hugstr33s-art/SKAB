@@ -85,6 +85,7 @@ Information about the metrics for anomaly detection and intuition behind the met
 | Algorithm | NAB (standard) | NAB (LowFP) | NAB (LowFN) | Number of Missed CPs | Number of FPs
 |---|---|---|---|---|---
 |Perfect detector | 100 | 100 | 100 | 0 | 0
+|**Astrarium v2.3.0 + Sense #55 (Zero-Training)** | **42.08** | **31.93** | **51.15** | **39** | 191
 |MSCRED | 32.42 | 16.53 | 40.28 | 55 | 342
 |Isolation forest | 26.16 | 19.5 | 30.82 | 76 | 135
 |T-squared+Q (PCA-based) | 25.35 | 14.51 | 31.33 | 72 | 232
