@@ -61,6 +61,8 @@ Information about the metrics for anomaly detection and intuition behind the met
 | Algorithm | F1 | FAR, % | MAR, %
 |---|---|---|---
 |Perfect detector | 1 | 0 | 0
+|**Astrarium v2.3.0 + Causal Hybrid (Zero-Training)** | **0.79** | 41.84 | **10.32**
+|**Chronostic Astrarium v2.3.0 (84-Clock, Zero-Training)** | **0.77** | 44.46 | **14.19**
 |Conv-AE |0.78 | 13.55 | 28.02
 |MSET |0.78 | 39.73 | 14.13
 |T-squared+Q (PCA-based) | 0.76 | 26.62 | 24.92
@@ -72,6 +74,8 @@ Information about the metrics for anomaly detection and intuition behind the met
 |Vanilla AE | 0.39 | 2.59 | 75.15
 |Isolation forest | 0.29 | 2.56 | 82.89
 |Null detector | 0  | 0 | 100
+
+> **Zero-Training Chronostic Astrarium v2.3.0 Benchmark (`core/astrarium_v23_benchmark.py`):** Evaluated across all 34 real SKAB fault streams under the exact official `train_size=400, shuffle=False` protocol using `core/metrics.py` (`chp_score`) and the compiled [Chronostic Astrarium v2.3.0](https://github.com/hugstr33s-art/chronostic-astrarium-v2) 84-clock 7-Sphere binaries (zero neural-network training, zero GPUs, zero test-set leakage). Credits: Christopher Daniel Kelley, Soren, & Kestrel.
 
 ### Changepoint detection problem
 
