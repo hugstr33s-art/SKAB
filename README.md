@@ -2,7 +2,7 @@
 
 🛠🛠🛠**The testbed is under repair right now. Unfortunately, we can't tell exactly when it will be ready and we be able to continue data collection. Information about it will be in the repository. Sorry for the delay.**
 
-❗️❗️❗️The current version of SKAB (v0.9) contains 34 datasets with collective anomalies. But the update to v1.0 will contain 300+ additional files with point and collective anomalies. It will make SKAB one of the largest changepoint-containing benchmarks, especially in the technical field.
+❗️❗️❗️The current version of SKAB (v0.9) contains 34 experiment recordings with collective anomalies, plus one anomaly-free baseline (35 CSV files total). The planned v1.0 update is expected to add 300+ files with point and collective anomalies.
 
 ## About SKAB [![Maintenance](https://img.shields.io/badge/Maintained%3F-yes-green.svg)](https://github.com/waico/SKAB/graphs/commit-activity) [![DOI](https://img.shields.io/badge/DOI-10.34740/kaggle/dsv/1693952-blue.svg)](https://doi.org/10.34740/KAGGLE/DSV/1693952) [![License: GPL v3.0](https://img.shields.io/badge/License-GPL%20v3.0-green.svg)](https://www.gnu.org/licenses/gpl-3.0.html)
 
@@ -18,6 +18,7 @@ SKAB consists of the following artifacts:
 3. Python modules for algorithms’ evaluation (now evaluation modules are being imported from [TSAD](https://github.com/waico/tsad) framework, while the details regarding the evaluation process are presented [here](https://github.com/waico/tsad/blob/main/examples/Evaluating.ipynb))
 4. Python [core](core/) with algorithms’ implementation
 5. Python [notebooks](#notebooks) with anomaly detection pipeline implementation for various algorithms
+6. This fork's [repository map](REPOSITORY_MAP.md), including the added Astrarium benchmark and result artifacts
 
 All the details about SKAB are presented in the following artifacts:
 
@@ -27,7 +28,7 @@ All the details about SKAB are presented in the following artifacts:
 
 ## Datasets
 
-The SKAB v0.9 corpus contains 35 individual data files in .csv format (datasets). The [data](data/) folder contains datasets from the benchmark. The structure of the data folder is presented in the [structure](./data/README.md) file. Each dataset represents a single experiment and contains a single anomaly. The datasets represent a multivariate time series collected from the sensors installed on the testbed. Columns in each data file are following:
+The SKAB v0.9 corpus contains 35 CSV files: 34 experiment recordings and one anomaly-free baseline. The [data](data/) folder contains the benchmark datasets; see the [data layout](data/README.md) for directory counts. Each experiment dataset represents a multivariate time series collected from the sensors installed on the testbed. Columns in each data file are following:
 
 - `datetime` - Represents dates and times of the moment when the value is written to the database (YYYY-MM-DD hh:mm:ss)
 - `Accelerometer1RMS` - Shows a vibration acceleration (Amount of g units)
